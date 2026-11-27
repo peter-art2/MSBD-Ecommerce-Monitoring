@@ -21,3 +21,8 @@ backups/*.zip
 olist_ecommerce
 .DS_Store
 Thumbs.db
+
+# Internal report drafting notes (keep local only)
+BAHAN_PENGEMBANGAN_LAPORAN_MSBD.md
+DAFTAR_BUKTI_LAPORAN.md
+DAFTAR_REFERENSI_AKADEMIK.md
