@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & local secrets
+.env
+.env.*
+
+# Runtime logs & process status
+logs/
+*.log
+
+# Backup archives (large binaries submitted separately)
+backups/*.zip
+
+# Misc stray/OS files
+olist_ecommerce
+.DS_Store
+Thumbs.db
